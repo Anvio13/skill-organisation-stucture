@@ -1,4 +1,4 @@
-# GenieUp Core · 0.1.0
+# GenieUp Core · 0.1.1
 
 Пилотный каталог Codex. [Исходные восемь навыков без изменений](https://github.com/Anvio13/skill-organisation-stucture/tree/758d129709635b7c38ab795e2232521e19514bef/skills). Ветка для импорта в Marketplace — `codex/genieup-pilot`. Поле Path оставьте пустым.
 

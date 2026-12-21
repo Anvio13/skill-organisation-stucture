@@ -1,6 +1,6 @@
 {
   "name": "genieup-core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Восемь навыков для корпоративных проектов. Стандарты и шаблоны подключаются отдельно через COMPANY_AGENT_LIBRARY.",
   "skills": "./skills/",
   "interface": {

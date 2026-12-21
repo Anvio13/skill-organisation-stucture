@@ -1,0 +1,15 @@
+{
+  "name": "genieup-pilot",
+  "interface": {
+    "displayName": "GenieUp Pilot"
+  },
+  "plugins": [
+    {
+      "name": "genieup-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/genieup-core"
+      }
+    }
+  ]
+}

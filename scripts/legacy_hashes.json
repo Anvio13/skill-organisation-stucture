@@ -1,0 +1,451 @@
+{
+  "01-architecture.md": {
+    "56695c5c45f4ded048d52a99469b226e79db6ac9da2b69571cbe4139ebfb07e9": [
+      "0.2.0"
+    ],
+    "8abf6b9142a2599788d81a46d2c655580273344c843f2be8cfd80d5f62f7440d": [
+      "0.2.2"
+    ],
+    "c5d061974f74b2550278b06489be667a0b45475235a88b13a2d5f1369c8567e9": [
+      "0.1.0",
+      "0.2.1"
+    ]
+  },
+  "02-standards-and-skills.md": {
+    "548ac4e2e5ae8aec8a26ca7608a96c9c56da80e66ec68531e94ae3a8f6a7b442": [
+      "0.2.0"
+    ],
+    "9d968f89387c3db16a62b71dc9ab3339227fde9faf746cac051935b4b6af7475": [
+      "0.1.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "03-workspace-audit.md": {
+    "6bab60b72d80437cd0bad43355cdfb707f8a36ab0123f91c1c93a95f3118456a": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "README.md": {
+    "2b7c2938038343a5d5ae806654fcb7a74efb82f3930290a00c70d8dc5daa1849": [
+      "0.2.2"
+    ],
+    "86e0bd47d2b295f059219aae3037c7abcbca0ab553ed2ecef23963ed80311b12": [
+      "0.1.0"
+    ],
+    "987baf073539fa83c461bf8d5b4848d2934d780b97ed1126f2687b873ce41e65": [
+      "0.2.0"
+    ],
+    "ab20e066551bb55d77c3c1ecbbc57c9a9822c29d192a92683b0f5e730616eb6e": [
+      "0.1.0"
+    ],
+    "ab96047e583e800741f4b892455536952d264c4d9844f928012fdd39b361a80d": [
+      "0.2.1"
+    ]
+  },
+  "VERSION": {
+    "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9": [
+      "0.2.0"
+    ],
+    "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6": [
+      "0.2.1"
+    ],
+    "998f6b887ed7a6ef44e84210d0237b715bed42ea7254f48dc418afec0a484103": [
+      "0.2.2"
+    ],
+    "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67": [
+      "0.1.0"
+    ]
+  },
+  "departments/README.md": {
+    "a9c63d85dc55fdd16063e08e8e6f78a393e557e9cf7bbe00079da3e53543abc2": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/accounting/README.md": {
+    "88067268231a75e25c2898c01a237fbf74525533209cd4eddf90cf6e8659da91": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/director/README.md": {
+    "f5477c8783f69cafba17b3498df90c8b4fa8fe46f3feb4d20df46e3b671e3e37": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/economist/README.md": {
+    "35b40a947c3e5fae09fb36e8c05d76786f54068d2cb3a0aff657a9f256e491b2": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/founder/README.md": {
+    "0d09e26705ddc6a5523f3985cb49c6ed425414dcc1d612252e84260050ea703f": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/marketing/README.md": {
+    "80a2df9bfbf94254b9502d0b953e79fae2961c61edbe666b5c0065e19476bd93": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/sales-director/README.md": {
+    "3391c5ddb8fa567b523a363da75b9413787c2f7a972e68e21d3aa0d4de6b7d9a": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "departments/visa-processing/README.md": {
+    "89ccd44bb00bd3ac469dd58b356210f2ada0778d1d8822ecbd8f2610b89d4be0": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "docs/ACCEPTANCE.md": {
+    "164cab155f02b4a44f9011bf6f3a9e780a19e822b794f29ebb1ecda121b92d53": [
+      "0.2.2"
+    ],
+    "cf26ae4397f146ba7f3f65c2090f6c08b8a2b9c5ed0292482f706a60578930d4": [
+      "0.2.0"
+    ],
+    "e2e90206d5f2bb14d3921b42f1a804e5b4fbbb8183df135cbddae572a9c2fb61": [
+      "0.1.0"
+    ],
+    "e490b9e98501deb200404e976421b36c377ad273ca43b764ad3e2e09c007f70e": [
+      "0.2.1"
+    ]
+  },
+  "docs/DEPLOYMENT-PROMPT.md": {
+    "1ecebe86a02e0ecfe886521c6c87e272981b7a994b5c6eea6d4ff1a59d3d8721": [
+      "0.2.1",
+      "0.2.2"
+    ],
+    "3eb782fc529369398ce3bc9a6f8573b1ae6fbfd7fea86306239e8327f76d1f5f": [
+      "0.2.0"
+    ],
+    "a663435422edf5a49f0f112871c3e9f144b29e24863869fd55fa1b6eef81511b": [
+      "0.1.0"
+    ]
+  },
+  "docs/IMPLEMENTATION.md": {
+    "5bed1456a804e9b27a9414fbcf046b876caa2d9867c1789dbc9775acd7aa8039": [
+      "0.2.1"
+    ],
+    "aed843c5a33bdd156f3a7f04d37f0bd7e9dcff5a91ce0a4c9ee7c3a4d4bd9bbc": [
+      "0.2.0"
+    ],
+    "c511b6db60767bdd118a87c10c273c7b5538382ba5e492e77a7f635f6b316c47": [
+      "0.1.0"
+    ],
+    "cb0d32abbd8f390b749fb355332b0b79d7aaf30c5a4deb82b445d81ad0fd6522": [
+      "0.2.2"
+    ]
+  },
+  "docs/INDEPENDENT-ACCEPTANCE.md": {
+    "a83ef866c4bd15c7fe10ce2f0a816a7d1409153c64d34b92324a1d754caba237": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "scripts/check_bundle.py": {
+    "29cf34737fc9255241fc92b30114b8da0c94eab262748855d30db9cb5b7002c6": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "skills/README.md": {
+    "9d92ae46bbf60a5eb0e0bb542e52e372ffb74ffc334b9d03fa2fb3e065f098c1": [
+      "0.2.0"
+    ],
+    "fe7e26b69cf9d9bfb11d2a2578cc53befcee601c049d2e2f181fbb0f57ac452c": [
+      "0.1.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "skills/audit-agent-workspace/SKILL.md": {
+    "107e3f715f6666b9ae1fbbfca8b2dbfd9900c8c61dfbd7f2b9ca63e7e5b771ad": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "skills/build-company-website/SKILL.md": {
+    "b7dae6bb9eaf30b006aafd9faa395fbcc1067a28231ea4538f5ee98a56fa4f66": [
+      "0.2.2"
+    ],
+    "f548ad7fd3a4760ecc5abb85f7dff19d39fac8c1879678fbbb2614920e6cd138": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "skills/check-windows-smb/SKILL.md": {
+    "19232c6562253fef918779a737281a05e30c4e18b17c569a4e2690c35c52795a": [
+      "0.2.0"
+    ]
+  },
+  "skills/check-windows-smb/references/windows-smb.md": {
+    "d93cc2e4a96643125047a95bbdee6451c38a5f232da3621fd1d9409aa40abfaf": [
+      "0.2.0"
+    ]
+  },
+  "skills/check-windows-smb/scripts/sandbox_mode.py": {
+    "295652bac8cfa3f136329ff6b1e11243ccb776c091fec2472796d6d1b19a7ed0": [
+      "0.2.0"
+    ]
+  },
+  "skills/create-company-presentation/SKILL.md": {
+    "296706d04030aa9bdd43cf4f49228f710435cb37aa04bb5c3644336316af6452": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "4d6c732a7273062124692803f411844f9d02515df6221c24882de546ab7d78ff": [
+      "0.2.2"
+    ]
+  },
+  "skills/find-company-project/SKILL.md": {
+    "2dfce962086fdd83837927042de59bb0828a49039e6ae6dd960f3bc5ce7c8afe": [
+      "0.2.2"
+    ],
+    "8bd7fc5344f71e7ca0fc617a3d9c4ac93b0d51b7c765cf719202bce079f48071": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "skills/handoff-project/SKILL.md": {
+    "5e361729a4df5c136e19b39bdb467bdda06da60bfc3ae1e52c0bc14c3e2e6f94": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "60d1c497a8e1db00ecb3ae7b2baa491bd7dd843adea209f785b8da5824fe8d8c": [
+      "0.2.2"
+    ]
+  },
+  "skills/initialize-company-project/SKILL.md": {
+    "a5b6f936cba2c8aaad81f8e7ca4564a8fe3f90f741d77e757e21dd7a32520532": [
+      "0.2.2"
+    ],
+    "b5ebe5206076e458cf6046f0d684d02f09e22647dbdf31bea8075be90f6d64d8": [
+      "0.2.0"
+    ],
+    "e826e807f9b31dd519f5c362a66206b6450511aee85cbeb845462413022be7e7": [
+      "0.1.0"
+    ],
+    "f7f49872076d4364c7c662425d8e62f5bb20249875e1bb30ddf3d7e517f0d53c": [
+      "0.2.1"
+    ]
+  },
+  "skills/migrate-project-safely/SKILL.md": {
+    "568fff114d0e88259b4121e9c93a4a6038c6f0f4c75bb58b5477e17a49930c12": [
+      "0.2.2"
+    ],
+    "8347bab03ac50490a17c8616e140e8dd354922c5e31f92cb0702478565afe5de": [
+      "0.1.0",
+      "0.2.1"
+    ],
+    "f4e9befd4423dc1f7822e2103a355da13526e6351eaf6b60b57d2b18fa2ee3fa": [
+      "0.2.0"
+    ]
+  },
+  "skills/publish-company-skill/SKILL.md": {
+    "c4bb87a0f4c6b9483654f7c2162d6b1b6355b36a57c51952ef757f4afb00623c": [
+      "0.2.2"
+    ],
+    "f577164486328b18b6713cdfd4a6ac296ae92f3782abcf6f5574e7d1f36badd3": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "standards/01-project.md": {
+    "7538d271e9d9d873e2d21c7367baaf11a993e87911ac7270b51fb3d37cad89fd": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "f6bd647261ccc1931dc5fbba163e2633bd57422ed892b19b16ce544df34b630e": [
+      "0.2.2"
+    ]
+  },
+  "standards/02-context.md": {
+    "a927bdd63b105a44f2200c8c400d6d457ad0bd1545e4d6bcf1dfbff184ed9ea1": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/03-decisions-logs.md": {
+    "d130122e5a1f4e399fee58b74800fdf57889405ede229c9cbb5d980db9813123": [
+      "0.2.2"
+    ],
+    "f269b0f48e8483239b2457f15d83a09a2f0a29f0043cb0186cad9426bb3725de": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "standards/04-skills.md": {
+    "e676e9c36b96f49e36b2852fc6c7c5cd54bf086593244b6274c74de42f1aad83": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/05-migration.md": {
+    "d852cf6661f6164ffbd437e839fb464e7412453bc06b6f0f5860b5fa772b7b22": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/06-audit.md": {
+    "5ca423c3982155618cfc04b5a480a8b4ddaabff3d98577a6896c1a3923508bc8": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/07-data-and-security.md": {
+    "62189b7760d3ebb5ba6846065a2a8a1c1a123d600c54cb5e0c5d81ccfaa8d4db": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/08-automation-release.md": {
+    "1448b2cc0b06eab2616773a636e4aafbb7f24f6a0d80b7bc8e6d86075c344197": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "standards/README.md": {
+    "54a61c6814204777d414fcbc01fee1983b9a5641026975a3cdf418e1e1d2e696": [
+      "0.2.0"
+    ],
+    "5dafd4b45f516af982dc10d3412dad1a2057592def2f37ae929c408556f1a487": [
+      "0.1.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/global/AGENTS.md": {
+    "11064ed1f99cae43c2c4d96694312d255830e6392c55276a6893843cd7975416": [
+      "0.2.2"
+    ],
+    "5246362880606270c0194ee3fa3c41dec663ddd8d8968ed313e09696029fe398": [
+      "0.1.0"
+    ],
+    "9a50b4d8c95f1295211576ef80b8b03a87b00f2453c54a102e87ffd78817ca40": [
+      "0.2.0"
+    ],
+    "a40573e09e0de72fddfaad5da3e89924eabe4d31702b609e3605835bcc3f3118": [
+      "0.2.1"
+    ]
+  },
+  "templates/project/AGENTS.md": {
+    "157c1cbe612f6ad18fb39a96f76312c644e189e5d5caec0ba3a4bc6adefaef8c": [
+      "0.2.0"
+    ],
+    "349a1a516a466175d996aab1d1ba16803c89b1f3f8ee60a3f0b35f8ceda56a6e": [
+      "0.1.0"
+    ],
+    "ba4981376d79fa74ad31bce225f0d634ce93dada8236a96fb4d067da40ff9ca7": [
+      "0.2.2"
+    ],
+    "bff11a6cc6d8c4130368814e8847b959745a74cae91cc7efd9c4cae5f7bf0618": [
+      "0.2.1"
+    ]
+  },
+  "templates/project/DECISIONS.md": {
+    "0b477755766abef5a2157ab40f77ed7d5bd4fb934ba2d2ef07a3883eca6c566a": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/project/INPUTS/README.md": {
+    "865cb8f4d03ebee2dcec8b3878732695d56df13de75e2f27ac2179c1ff72e38c": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/project/LOGS/README.md": {
+    "77883c1a63d0ddd74b6b30be1ac8f41973eda9b684321ef3ddf5772e9ed78e72": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/project/PROJECT.md": {
+    "7e42d251c4a801915bc0976e5b582a04054307493b7b2acceb22c1a762188227": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/project/README.md": {
+    "bac79f1c847dafaeda074bb2edd7b354cc0d095131d308ec9d01b84a6a3c5df2": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "templates/project/RESULTS/README.md": {
+    "5bda06d215dd4499b81ecb7ecbd7e20c9be6f9af35386991a42435834141bf79": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+    ]
+  },
+  "tests/test_sandbox_mode.py": {
+    "d01fc127c3b1d0f771b53e1fba9cb44056084ad4b30e4094736c448ff3fb3584": [
+      "0.2.0"
+    ]
+  }
+}

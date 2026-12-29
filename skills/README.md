@@ -7,6 +7,8 @@
 - [audit-agent-workspace](audit-agent-workspace/SKILL.md): Проверить организацию рабочих проектов компании по чек-листу. Применять для разового или регулярного аудита, не для массовой очистки.
 - [migrate-project-safely](migrate-project-safely/SKILL.md): Подготовить безопасный перенос и организацию существующего проекта в сетевой среде. Применять при миграции или реорганизации папок.
 - [find-company-project](find-company-project/SKILL.md): Найти проекты и источники по запросу сотрудника или руководителя. Применять для навигации по доступным папкам и реестрам.
-- [publish-company-skill](publish-company-skill/SKILL.md): Подготовить выпуск или обновление корпоративного skill. Применять при переносе повторяемого навыка в библиотеку компании.
+- [find-company-skill](find-company-skill/SKILL.md) — поиск готового навыка по задаче в проекте, отделе и компании.
+- [save-department-skill](save-department-skill/SKILL.md) — сохранение полного пакета в отделе после правок.
+- [publish-company-skill](publish-company-skill/SKILL.md) — утверждение редакции, откат или выпуск для компании.
 - [build-company-website](build-company-website/SKILL.md): Разработать или обновить сайт компании по проектному заданию. Применять для страниц и веб-интерфейсов.
 - [create-company-presentation](create-company-presentation/SKILL.md): Подготовить презентацию по материалам компании или проекта. Применять при создании или существенной переработке презентации.

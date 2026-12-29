@@ -1,0 +1,42 @@
+name: Проверка комплекта
+on:
+  push:
+    branches: [main, 'release/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            python: '3.12'
+          - os: ubuntu-latest
+            python: '3.10'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -B scripts/upgrade.py manifest
+      - run: python -B scripts/check_bundle.py
+      - run: python -B -m unittest discover -s tests -v
+      - name: Parse watcher and run a local dry check
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $code = Get-Content -Raw -LiteralPath .\scripts\skill_watch.ps1
+          [void][scriptblock]::Create($code)
+          $test = Join-Path $env:RUNNER_TEMP 'skill-watch-syntax'
+          $exe = (Get-Command python.exe).Source
+          .\scripts\skill_watch.ps1 -Action Status -Project $test -PythonExe $exe -Config "$test.json"

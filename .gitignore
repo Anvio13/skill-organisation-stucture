@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .env
 .env.*
+*.json.local/
+*.bak
+*.local.json
+*.session
+*.log
